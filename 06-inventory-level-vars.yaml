@@ -1,0 +1,7 @@
+- name: Demo on Inventory vars
+  hosts: local
+  connection: local
+  tasks:
+    - name: print the vars through inventory
+      debug:
+        msg : "Hi course is {{ course }}, trainer is {{ trainer }}, duration is {{ duration }}"
