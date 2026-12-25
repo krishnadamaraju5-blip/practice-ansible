@@ -1,0 +1,8 @@
+- name: nginx on demo
+  hosts: frontend
+  tasks:
+    - name: Installing nginx
+      package:
+       - name: nginx
+         state: present
+         enable: yes
