@@ -6,4 +6,4 @@
   tasks:
     - name: print the vars
       debug:
-        msg "Hi, I am trainer {{ trainer }} teaching course {{ course }}, duration is {{ duration }}"
+        msg: "Hi, I am trainer {{ trainer }} teaching course {{ course }}, duration is {{ duration }}"
