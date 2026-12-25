@@ -3,6 +3,6 @@
   tasks:
     - name: Installing nginx
       package:
-       - name: nginx
-         state: present
-         enable: yes
+        name: nginx
+        state: present
+        enable: yes
