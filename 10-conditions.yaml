@@ -4,13 +4,14 @@
   vars_prompt:
     - name: given_number
       prompt: Please enter the number
+      private: false
   tasks:
     - name: Given number is even
       debug:
         msg: "Given number is {{ given_number }}"
-      when: given_number % 2 == 0 # expression
+      when: (given_number | int )  % 2 == 0 # expression
 
     - name: Given number is odd
       debug:
         msg: "Given number is {{ given_number }}"
-      when: given_number %2 != 0 # expression 
+      when: (given_number | int ) %2 != 0 # expression 
