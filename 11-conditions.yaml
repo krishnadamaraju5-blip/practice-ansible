@@ -1,0 +1,16 @@
+- name: to install packages depending on linux distro
+  hosts: local
+  connection: local
+  become: yes
+  tasks:
+    - name: 
+      dnf:
+        name: nginx
+        state: present
+      when: ansible_facts.os_family == "RedHat"
+
+    - name:
+      apt:
+        name: nginx
+        state: present
+      when: ansible_facts.os_family == "Debian"
