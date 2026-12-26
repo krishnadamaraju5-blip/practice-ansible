@@ -1,0 +1,30 @@
+- name: demo on data types
+  hosts: local
+  connection: local
+  vars:
+    course: "AIOps with DevOps"
+    duration_in_months: 4.5 
+    duration_in_hours: 150.5
+    more_detailed_information:
+      trainer_name: "Shashank"
+      experience_in_year: 1
+    topics:
+      - Linux
+      - Shell
+      - Ansible
+      - Terraform
+      - Docker
+      - Kubernetes
+      - Git
+    
+  tasks:
+    - name: print the data types
+      debug:
+        msg: |
+          "{{ course }} : {{ course | type_debug }}"
+          "{{ duration_in_months }} : {{ duration_in_months | type_debug }}"
+          "{{ duration_in_hours }}  : {{ duration_in_hours  | type_debug }}"
+          "{{ more_detailed_information }} : {{ more_detailed_information | type_debug }}"
+          "{{ topics }} : {{ topics | type_debug }}"
+
+          
